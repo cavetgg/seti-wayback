@@ -1247,6 +1247,7 @@ https://www.seti.pr.gov.br/Noticia/Com-apresentacao-de-projetos-Governo-promove-
 https://www.seti.pr.gov.br/Noticia/Com-aprovacao-do-CNPq-laboratorio-da-UEL-vai-estudar-bacterias-super-resistentes
 https://www.seti.pr.gov.br/Noticia/Com-atendimento-humanizado-HUOP-dobra-numero-de-consultas-de-fissuras-labiopalatais
 https://www.seti.pr.gov.br/Noticia/Com-atividades-gratuitas-Carreta-da-Inovacao-chega-Fenix-e-Prado-Ferreira
+https://www.seti.pr.gov.br/Noticia/Com-atividades-gratuitas-Carreta-da-Inovacao-chega-a-Piraquara-e-Jaguariaiva
 https://www.seti.pr.gov.br/Noticia/Com-atualizacao-de-lei-Parana-podera-destinar-recursos-aos-municipios-para-inovacao
 https://www.seti.pr.gov.br/Noticia/Com-aulas-partir-de-17-de-junho-UEL-divulga-calendario-academico-de-2024
 https://www.seti.pr.gov.br/Noticia/Com-aumento-das-certificacoes-ISO-9001-Tecpar-fortalece-qualidade-das-empresas
@@ -1711,6 +1712,7 @@ https://www.seti.pr.gov.br/Noticia/Cresce-parceria-entre-Parana-e-Rhone-Alpes
 https://www.seti.pr.gov.br/Noticia/Cresce-procura-pelo-mestrado-Sociedade-e-Desenvolvimento-da-Unespar
 https://www.seti.pr.gov.br/Noticia/Cresce-relevancia-internacional-da-revista-cientifica-editada-pelo-Tecpar
 https://www.seti.pr.gov.br/Noticia/Criada-para-apoiar-acoes-culturais-Bolsa-Parana-Criativo-encerra-atividades-nesta-quarta
+https://www.seti.pr.gov.br/Noticia/Criada-pelo-IDR-PR-raca-Puruna-completa-dez-anos-com-foco-no-melhoramento-genetico-para
 https://www.seti.pr.gov.br/Noticia/Criancas-desvendam-segredos-da-ciencia-e-tecnologia
 https://www.seti.pr.gov.br/Noticia/Criancas-do-Caic-plantam-50-araucarias-em-comemoracao-aos-50-anos-da-UEPG
 https://www.seti.pr.gov.br/Noticia/Criancas-e-adolescentes-ajudam-colorir-pediatria-do-Hospital-Universitario-do-Oeste
@@ -4396,6 +4398,7 @@ https://www.seti.pr.gov.br/Noticia/Incubada-na-Intec-Werker-lanca-impressora-3D-
 https://www.seti.pr.gov.br/Noticia/Incubada-na-Intec-lanca-produto-no-Rio-de-Janeiro-com-foco-nas-Olimpiadas
 https://www.seti.pr.gov.br/Noticia/Incubada-na-Intuel-fecha-parceria-de-baixo-carbono-com-empresas-europeias
 https://www.seti.pr.gov.br/Noticia/Incubada-no-Tecpar-empresa-desenvolve-bengala-inteligente-para-deficientes-visuais
+https://www.seti.pr.gov.br/Noticia/Incubada-no-Tecpar-startup-cria-tecnologia-para-reproducao-de-plantas-in-vitro
 https://www.seti.pr.gov.br/Noticia/Incubada-no-Tecpar-startup-quer-aumentar-eficiencia-do-processo-de-geracao-de-energia-solar
 https://www.seti.pr.gov.br/Noticia/Incubada-pelo-Tecpar-startup-produz-pele-artificial-de-animais-para-simular-cirurgias
 https://www.seti.pr.gov.br/Noticia/Incubadas-da-UEL-sao-destaque-em-evento-de-Ecoinovacao
@@ -5495,6 +5498,7 @@ https://www.seti.pr.gov.br/Noticia/Nota-de-Pesar-Falecimento-do-professor-Ewaldo
 https://www.seti.pr.gov.br/Noticia/Nota-de-falecimento
 https://www.seti.pr.gov.br/Noticia/Nota-de-falecimento-Morre-aos-88-anos-ex-presidente-do-Tecpar-Dinor-Voss
 https://www.seti.pr.gov.br/Noticia/Notas-do-Enem-serao-utilizadas-pela-Unicentro-para-preencher-vagas-remanescentes-de-2019
+https://www.seti.pr.gov.br/Noticia/Noticia-Boa-Parana-aborda-os-desafios-do-abastecimento-de-agua-e-a-preservacao-dos-rios
 https://www.seti.pr.gov.br/Noticia/Noticia-Boa-Parana-como-investimentos-em-ciencia-e-tecnologia-viram-beneficios-ao-cidadao
 https://www.seti.pr.gov.br/Noticia/Noticia-Boa-Parana-debate-como-pesquisa-cientifica-vai-dos-laboratorios-para-o-dia-dia-das
 https://www.seti.pr.gov.br/Noticia/Nova-Galeria-de-Reitores-abre-comemoracoes-de-10-anos-da-UENP
@@ -8913,6 +8917,7 @@ https://www.seti.pr.gov.br/Noticia/TECPAR-realiza-Feira-de-Estagios-para-estudan
 https://www.seti.pr.gov.br/Noticia/TI-na-pratica-alunos-do-Talento-Tech-fazem-visita-imersiva-na-Smart-City-Expo-Curitiba
 https://www.seti.pr.gov.br/Noticia/TV-Educativa-exibe-ciclo-de-debates-sobre-extensao-universitaria-no-Parana
 https://www.seti.pr.gov.br/Noticia/TV-Educativa-exibe-programa-sobre-projeto-do-assentamento-Paiol-de-Telha
+https://www.seti.pr.gov.br/Noticia/TV-Parana-Turismo-e-destaque-no-Premio-APRE-Florestas-de-Jornalismo
 https://www.seti.pr.gov.br/Noticia/TV-Parana-Turismo-e-radios-Educativa-discutem-desafios-da-comunicacao-em-encontro-em
 https://www.seti.pr.gov.br/Noticia/TV-Parana-Turismo-estreia-programa-sobre-ciencia-e-inovacao-nas-universidades
 https://www.seti.pr.gov.br/Noticia/TV-Parana-Turismo-seleciona-novos-produtos-audiovisuais-veja-como-se-inscrever
