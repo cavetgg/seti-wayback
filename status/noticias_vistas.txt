@@ -1683,6 +1683,7 @@ https://www.seti.pr.gov.br/Noticia/Coordenadores-do-UAB-debatem-implementacao-do
 https://www.seti.pr.gov.br/Noticia/Coordenadores-do-Universidade-Sem-Fronteiras-participam-da-Interiorizacao-da-Escola-de
 https://www.seti.pr.gov.br/Noticia/Copel-abre-edicao-2026-do-programa-de-bolsas-e-tutoria-estudantes-universitarios
 https://www.seti.pr.gov.br/Noticia/Copel-abre-edital-que-concede-bolsas-para-alunos-cotista-de-Engenharia-Eletrica
+https://www.seti.pr.gov.br/Noticia/Copel-destina-R-406-milhoes-para-modernizacao-energetica-de-hospitais-universitarios
 https://www.seti.pr.gov.br/Noticia/Cops-libera-2a-convocacao-do-Vestibular-2018
 https://www.seti.pr.gov.br/Noticia/Coracao-Azul-Parana-participa-de-mobilizacao-contra-o-trafico-de-pessoas
 https://www.seti.pr.gov.br/Noticia/Coral-Parana-entoa-cancoes-natalinas-na-Seti
@@ -3168,6 +3169,7 @@ https://www.seti.pr.gov.br/Noticia/Fundacao-Araucaria-abre-edital-para-financiam
 https://www.seti.pr.gov.br/Noticia/Fundacao-Araucaria-abre-inscricoes-para-apoio-organizacao-de-eventos-cientificos
 https://www.seti.pr.gov.br/Noticia/Fundacao-Araucaria-abre-inscricoes-para-bolsas
 https://www.seti.pr.gov.br/Noticia/Fundacao-Araucaria-abre-inscricoes-para-bolsas-de-Mestrado-e-Doutorado
+https://www.seti.pr.gov.br/Noticia/Fundacao-Araucaria-abre-inscricoes-para-mobilidade-academica-no-Canada
 https://www.seti.pr.gov.br/Noticia/Fundacao-Araucaria-abre-selecao-para-bolsistas
 https://www.seti.pr.gov.br/Noticia/Fundacao-Araucaria-adota-medidas-com-relacao-ao-Coronavirus
 https://www.seti.pr.gov.br/Noticia/Fundacao-Araucaria-aplica-R-82-milhoes-em-quatro-anos
@@ -4121,6 +4123,7 @@ https://www.seti.pr.gov.br/Noticia/HU-dos-Campos-Gerais-ganha-ala-especializada-
 https://www.seti.pr.gov.br/Noticia/HU-dos-Campos-Gerais-oferta-vagas-para-Concurso-em-Residencia-Medica
 https://www.seti.pr.gov.br/Noticia/HU-entrega-reformas-das-UTIs-1-e-2
 https://www.seti.pr.gov.br/Noticia/HU-inaugura-ala-administrativa-e-central-de-materiais-medicos
+https://www.seti.pr.gov.br/Noticia/HUBX-IA-programa-que-apoia-empresas-na-adocao-de-solucoes-de-IA-conclui-ciclo-de-divulgacao
 https://www.seti.pr.gov.br/Noticia/HUM-abre-processo-de-selecao-para-residencia-multi-e-uniprofissinal
 https://www.seti.pr.gov.br/Noticia/HUM-abre-processo-seletivo-para-medicos
 https://www.seti.pr.gov.br/Noticia/HUM-conta-com-freezer-de-ultrabaixa-temperatura-que-pode-armazenar-vacinas-da-Pfizer
@@ -5587,6 +5590,7 @@ https://www.seti.pr.gov.br/Noticia/Novo-lote-de-vacinas-contra-Covid-deve-ter-20
 https://www.seti.pr.gov.br/Noticia/Novo-lote-de-vacinas-da-Pfizer-sera-distribuido-para-Capital-e-Interior-do-Parana
 https://www.seti.pr.gov.br/Noticia/Novo-lote-preve-quase-400-mil-vacinas-contra-Covid-19-para-o-Parana
 https://www.seti.pr.gov.br/Noticia/Novo-pacto-federativo-e-discutido-no-Forum-Social-do-Mercosul
+https://www.seti.pr.gov.br/Noticia/Novo-plano-estadual-dos-direitos-das-mulheres-orienta-politicas-publicas-de-igualdade-de
 https://www.seti.pr.gov.br/Noticia/Novo-portal-de-noticias-do-governo-entra-no-ar
 https://www.seti.pr.gov.br/Noticia/Novo-presidente-do-Tecpar-anuncia-mais-divulgacao-do-trabalho-do-instituto
 https://www.seti.pr.gov.br/Noticia/Novo-programa-Universidade-Em-Movimento-e-bem-recebido-na-Fecea
@@ -6510,6 +6514,7 @@ https://www.seti.pr.gov.br/Noticia/Pesquisadora-da-UEL-utiliza-fisica-nuclear-pa
 https://www.seti.pr.gov.br/Noticia/Pesquisadora-da-UEM-transforma-macauba-em-embalagens-biodegradaveis
 https://www.seti.pr.gov.br/Noticia/Pesquisadora-da-UEPG-traz-dados-ineditos-sobre-casos-de-sifilis-no-Parana
 https://www.seti.pr.gov.br/Noticia/Pesquisadora-da-Unicentro-inova-com-transformacao-de-residuo-de-aluminio-como-base-em
+https://www.seti.pr.gov.br/Noticia/Pesquisadora-do-NAPI-Emergencia-Climatica-e-vencedora-de-premio-do-CNPq
 https://www.seti.pr.gov.br/Noticia/Pesquisadora-ucraniana-especializada-em-literatura-oferece-curso-de-poesia-na-UEL
 https://www.seti.pr.gov.br/Noticia/Pesquisadora-ucraniana-que-esta-na-UEL-completa-nove-meses-no-Parana
 https://www.seti.pr.gov.br/Noticia/Pesquisadoras-da-UEL-buscam-voluntarios-para-ensaios-sobre-sede-em-pacientes-internados
