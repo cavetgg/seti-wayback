@@ -6456,6 +6456,7 @@ https://www.seti.pr.gov.br/Noticia/Pesquisa-de-professora-da-UEL-analisa-condica
 https://www.seti.pr.gov.br/Noticia/Pesquisa-de-saude-publica-da-UEPG-analisa-qualidade-de-vida-de-pessoas-com-HIV
 https://www.seti.pr.gov.br/Noticia/Pesquisa-de-universidades-vai-facilitar-atendimento-lactante-com-leite-empedrado
 https://www.seti.pr.gov.br/Noticia/Pesquisa-do-CTU-mostra-potencial-construtivo-do-bambu
+https://www.seti.pr.gov.br/Noticia/Pesquisa-do-IDR-Parana-mostra-como-residuo-da-avicultura-pode-virar-fertilizante
 https://www.seti.pr.gov.br/Noticia/Pesquisa-do-Ipardes-sobre-perfil-socioeconomico-da-populacao-chega-mais-131-cidades
 https://www.seti.pr.gov.br/Noticia/Pesquisa-do-Parana-aponta-que-genetica-influencia-impacto-da-Covid-19-nas-pessoas
 https://www.seti.pr.gov.br/Noticia/Pesquisa-do-Parana-desenvolve-aviao-agricola-de-pulverizacao-nao-tripulado
@@ -8876,6 +8877,7 @@ https://www.seti.pr.gov.br/Noticia/Startup-incubada-no-Tecpar-busca-facilitar-ju
 https://www.seti.pr.gov.br/Noticia/Startup-incubada-no-Tecpar-desenvolve-solucao-para-tratamento-de-feridas-complexas
 https://www.seti.pr.gov.br/Noticia/Startup-incubada-no-Tecpar-quer-nacionalizar-producao-de-testes-rapidos
 https://www.seti.pr.gov.br/Noticia/Startup-incubada-pelo-Tecpar-desenvolve-tecnologia-para-aprimorar-producao-farmaceutica-no
+https://www.seti.pr.gov.br/Noticia/Startup-incubada-pelo-Tecpar-desenvolve-tecnologia-para-transformar-residuos-da-mandioca-em
 https://www.seti.pr.gov.br/Noticia/Startup-incubada-pelo-Tecpar-vai-doar-100-bengalas-inteligentes-para-deficientes-visuais
 https://www.seti.pr.gov.br/Noticia/Startups-das-universidades-estaduais-participam-de-evento-de-inovacao-do-Facebook
 https://www.seti.pr.gov.br/Noticia/Startups-desenvolvem-jogo-educativo-e-plataforma-para-incentivar-doacao-de-sangue
@@ -9523,6 +9525,7 @@ https://www.seti.pr.gov.br/Noticia/UEL-desenvolve-305-projetos-de-extensao-com-f
 https://www.seti.pr.gov.br/Noticia/UEL-desenvolve-dermocosmetico-para-combater-bacterias-multirresistentes
 https://www.seti.pr.gov.br/Noticia/UEL-desenvolve-estudo-para-implantacao-de-aeroporto-do-Sudoeste-do-PR
 https://www.seti.pr.gov.br/Noticia/UEL-desenvolve-ferramenta-de-Inteligencia-Artificial-para-Gestao-Publica
+https://www.seti.pr.gov.br/Noticia/UEL-desenvolve-moradias-em-escala-real-por-impressao-3D-para-pessoas-em-vulnerabilidade
 https://www.seti.pr.gov.br/Noticia/UEL-desenvolve-pesquisa-inedita-na-area-de-Odontologia
 https://www.seti.pr.gov.br/Noticia/UEL-discute-impacto-da-pandemia-e-define-taxa-do-vestibular-2022-em-R-14000
 https://www.seti.pr.gov.br/Noticia/UEL-disponibiliza-3a-chamada-do-Vestibular-2019-nesta-sexta-feira-1o
