@@ -1118,6 +1118,7 @@ https://www.seti.pr.gov.br/Noticia/Com-10-mil-alunos-Unespar-comemora-10-anos-em
 https://www.seti.pr.gov.br/Noticia/Com-10-mil-alunos-matriculados-Unespar-completa-uma-decada-como-instituicao-no-Parana
 https://www.seti.pr.gov.br/Noticia/Com-1042-vagas-e-possibilidade-de-escolher-dois-cursos-UENP-abre-inscricoes-do-vestibular
 https://www.seti.pr.gov.br/Noticia/Com-108-novos-animais-governo-atualiza-Lista-de-Especies-da-Fauna-Ameacada
+https://www.seti.pr.gov.br/Noticia/Com-12-mil-vagas-UEM-aplica-neste-domingo-o-Vestibular-de-Verao-2026
 https://www.seti.pr.gov.br/Noticia/Com-12-mil-vagas-UEPG-abre-inscricoes-para-o-Vestibular-2025
 https://www.seti.pr.gov.br/Noticia/Com-12-mil-vagas-Unicentro-abre-inscricoes-para-o-vestibular-2025
 https://www.seti.pr.gov.br/Noticia/Com-120-vagas-inscricoes-para-o-Cursinho-Pre-Vestibular-da-UEM-vao-ate-8-de-marco
@@ -3341,6 +3342,7 @@ https://www.seti.pr.gov.br/Noticia/Ganhando-o-Mundo-da-Ciencia-abre-inscricoes-p
 https://www.seti.pr.gov.br/Noticia/Ganhando-o-Mundo-da-Ciencia-amplia-fronteiras-para-docentes-e-universitarios-paranaenses
 https://www.seti.pr.gov.br/Noticia/Ganhando-o-Mundo-da-Ciencia-inscricoes-para-bolsas-no-Japao-estao-abertas
 https://www.seti.pr.gov.br/Noticia/Ganhando-o-Mundo-da-Ciencia-oferece-41-vagas-academicas-de-intercambio-para-Australia
+https://www.seti.pr.gov.br/Noticia/Ganhando-o-Mundo-da-Ciencia-programa-apoia-pesquisadores-e-conecta-Parana-e-Australia
 https://www.seti.pr.gov.br/Noticia/Ganhando-o-Mundo-levara-100-alunos-do-Parana-para-Nova-Zelandia-inscricoes-estao-abertas
 https://www.seti.pr.gov.br/Noticia/Ganhando-o-Mundo-vira-experiencia-inesquecivel-para-os-alunos-da-rede-estadual
 https://www.seti.pr.gov.br/Noticia/Geleia-de-pitaya-de-produtores-de-Bela-Vista-da-Caroba-vai-ser-apresentada-em-feira-no
@@ -3754,6 +3756,7 @@ https://www.seti.pr.gov.br/Noticia/Governo-do-Parana-investiu-R-6097-milhoes-em-
 https://www.seti.pr.gov.br/Noticia/Governo-do-Parana-lamenta-profundamente-morte-de-Maria-Jose-Piana-esposa-do-vice-governador
 https://www.seti.pr.gov.br/Noticia/Governo-do-Parana-lanca-Residencia-Tecnica-para-profissionais-de-Arquitetura-e-Urbanismo-e
 https://www.seti.pr.gov.br/Noticia/Governo-do-Parana-lanca-campanha-para-incentivar-denuncias-de-racismo
+https://www.seti.pr.gov.br/Noticia/Governo-do-Parana-lanca-catalogo-com-154-cursos-online-gratuitos-e-de-curta-duracao
 https://www.seti.pr.gov.br/Noticia/Governo-do-Parana-lanca-chamadas-publicas-do-PIBEX-e-PIBIS-com-recomendacao-dos-projetos
 https://www.seti.pr.gov.br/Noticia/Governo-do-Parana-lanca-concurso-de-inovacao-para-criacao-de-bengalas-inteligentes
 https://www.seti.pr.gov.br/Noticia/Governo-do-Parana-lanca-edital-de-Programa-para-Jovens-Pesquisadores
@@ -6215,6 +6218,7 @@ https://www.seti.pr.gov.br/Noticia/Parana-tem-10846-vagas-em-universidades-publi
 https://www.seti.pr.gov.br/Noticia/Parana-tem-1485-propriedades-rurais-certificadas-com-producao-de-organicos
 https://www.seti.pr.gov.br/Noticia/Parana-tem-1723-leitos-exclusivos-para-pacientes-de-Covid-19
 https://www.seti.pr.gov.br/Noticia/Parana-tem-7-dos-25-cursos-superiores-do-Brasil-com-nota-maxima-no-Enade
+https://www.seti.pr.gov.br/Noticia/Parana-tem-a-segunda-maior-proporcao-de-jovens-no-ensino-superior-do-Brasil
 https://www.seti.pr.gov.br/Noticia/Parana-tem-dez-projetos-aprovados-e-investe-R-3-milhoes-na-iniciativa-Amazonia-10
 https://www.seti.pr.gov.br/Noticia/Parana-tem-ecossistema-de-inovacao-fortalecido-por-novas-leis-integracao-e-dialogo
 https://www.seti.pr.gov.br/Noticia/Parana-tem-maior-aprovacao-em-edital-voltado-insercao-de-pesquisadores-em-empresas
@@ -6564,6 +6568,7 @@ https://www.seti.pr.gov.br/Noticia/Pesquisadores-da-UEM-verificam-impacto-da-cov
 https://www.seti.pr.gov.br/Noticia/Pesquisadores-da-UENP-participam-de-projeto-para-desenvolver-novo-modelo-de-respirador
 https://www.seti.pr.gov.br/Noticia/Pesquisadores-da-UEPG-conquistam-premios
 https://www.seti.pr.gov.br/Noticia/Pesquisadores-da-UEPG-conquistam-vagas-para-intercambio-no-exterior
+https://www.seti.pr.gov.br/Noticia/Pesquisadores-da-UEPG-descobrem-silencio-de-neuronios-que-pode-auxiliar-na-terapia-da
 https://www.seti.pr.gov.br/Noticia/Pesquisadores-da-UEPG-desenvolvem-reator-de-compostagem-de-residuos-de-cigarro
 https://www.seti.pr.gov.br/Noticia/Pesquisadores-da-UEPG-inauguram-Painel-Geoturistico-em-Prudentopolis
 https://www.seti.pr.gov.br/Noticia/Pesquisadores-da-UEPG-publicam-estudos-sobre-relacao-metereologia-e-Covid-19
@@ -9787,6 +9792,7 @@ https://www.seti.pr.gov.br/Noticia/UEL-recebe-doacao-de-2-mil-pecas-de-roupas-e-
 https://www.seti.pr.gov.br/Noticia/UEL-recebe-inscricoes-para-cursos-de-especializacao-dirigidos-designers
 https://www.seti.pr.gov.br/Noticia/UEL-recebe-inscricoes-para-transferencia-externa
 https://www.seti.pr.gov.br/Noticia/UEL-recebe-mais-de-R-1-milhao-para-melhorias-na-parte-eletrica-do-Museu-Historico-de
+https://www.seti.pr.gov.br/Noticia/UEL-recebe-predio-do-Centro-de-Inovacao-para-ampliar-conexao-entre-academia-e-empresas
 https://www.seti.pr.gov.br/Noticia/UEL-recebe-quarto-pesquisador-ucraniano-por-meio-do-programa-de-acolhimento-cientistas
 https://www.seti.pr.gov.br/Noticia/UEL-recebe-royalties-gerados-com-transferencia-de-tecnologia
 https://www.seti.pr.gov.br/Noticia/UEL-recebe-terceiro-pesquisador-ucraniano-pelo-Programa-de-Acolhimento-Cientistas
