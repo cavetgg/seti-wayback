@@ -1,12 +1,12 @@
 {
-  "data_utc": "2026-12-07T19:55:50+00:00",
-  "fila": 29,
-  "noticias_na_fila": 2,
-  "processadas": 29,
-  "enviado": 25,
-  "pulado": 4,
+  "data_utc": "2026-12-08T07:45:25+00:00",
+  "fila": 27,
+  "noticias_na_fila": 0,
+  "processadas": 27,
+  "enviado": 27,
+  "pulado": 0,
   "erro": 0,
-  "minutos": 39.7,
+  "minutos": 31.9,
   "interrompido": null,
   "erros": []
 }
