@@ -908,6 +908,7 @@ https://www.seti.pr.gov.br/Noticia/Carreta-da-Inovacao-leva-tecnologias-interati
 https://www.seti.pr.gov.br/Noticia/Carreta-da-Inovacao-oferece-atividades-em-Perobal-e-Sertaneja-nesta-semana
 https://www.seti.pr.gov.br/Noticia/Carreta-da-Inovacao-oferece-atividades-gratuitas-em-Iguaracu-e-Campina-da-Lagoa
 https://www.seti.pr.gov.br/Noticia/Carreta-da-Inovacao-oferece-atividades-gratuitas-em-Rosario-do-Ivai-e-Guapirama-na-semana
+https://www.seti.pr.gov.br/Noticia/Carreta-da-Inovacao-oferta-atividades-de-ciencia-e-tecnologia-em-Missal-e-Guamiranga
 https://www.seti.pr.gov.br/Noticia/Carreta-da-Inovacao-oferta-atividades-em-Antonina-e-Paranagua-nesta-semana
 https://www.seti.pr.gov.br/Noticia/Carreta-da-Inovacao-ofertara-atividades-gratuitas-em-Rio-Branco-do-Ivai
 https://www.seti.pr.gov.br/Noticia/Carreta-da-Inovacao-participa-da-Virada-da-Inovacao-de-Cornelio-Procopio-na-sexta
@@ -5870,6 +5871,7 @@ https://www.seti.pr.gov.br/Noticia/Parana-Mais-Organico-certifica-primeiros-agri
 https://www.seti.pr.gov.br/Noticia/Parana-Mais-Organico-e-UEL-certificam-area-em-Londrina
 https://www.seti.pr.gov.br/Noticia/Parana-Mais-Organico-e-referencia-em-certificacao-no-pais
 https://www.seti.pr.gov.br/Noticia/Parana-Parle-Francais-seleciona-profissional-graduado
+https://www.seti.pr.gov.br/Noticia/Parana-Produtivo-entrega-planos-de-desenvolvimento-com-potenciais-de-cada-regiao
 https://www.seti.pr.gov.br/Noticia/Parana-Rosa-amplia-acoes-de-saude-integral-mulheres
 https://www.seti.pr.gov.br/Noticia/Parana-Rosa-encerra-com-lancamento-de-edital-para-pesquisa-voltado-mulheres-com-cancer-de
 https://www.seti.pr.gov.br/Noticia/Parana-Rosa-une-Estado-e-municipios-para-reforcar-cuidados-com-saude-da-mulher
@@ -6215,6 +6217,7 @@ https://www.seti.pr.gov.br/Noticia/Parana-seleciona-profissionais-de-Arquitetura
 https://www.seti.pr.gov.br/Noticia/Parana-separa-20-mil-doses-para-imunizar-trabalhadores-do-Ensino-Superior
 https://www.seti.pr.gov.br/Noticia/Parana-separa-4393-mil-vacinas-para-novos-grupos-e-inicia-distribuicao-veja-divisao
 https://www.seti.pr.gov.br/Noticia/Parana-sera-responsavel-pelo-banco-brasileiro-de-antigenos-e-vacinas-contra-febre-aftosa
+https://www.seti.pr.gov.br/Noticia/Parana-supera-proprio-recorde-e-entrega-R-410-milhoes-em-equipamentos-de-seguranca
 https://www.seti.pr.gov.br/Noticia/Parana-tem-10846-vagas-em-universidades-publicas-pelo-Sisu-2026
 https://www.seti.pr.gov.br/Noticia/Parana-tem-1485-propriedades-rurais-certificadas-com-producao-de-organicos
 https://www.seti.pr.gov.br/Noticia/Parana-tem-1723-leitos-exclusivos-para-pacientes-de-Covid-19
@@ -8634,6 +8637,7 @@ https://www.seti.pr.gov.br/Noticia/Seti-e-universidades-estaduais-reforcam-campa
 https://www.seti.pr.gov.br/Noticia/Seti-e-universidades-estudam-melhorias-para-o-ensino-superior
 https://www.seti.pr.gov.br/Noticia/Seti-em-lancamento-de-produto-inedito-que-controla-infeccao
 https://www.seti.pr.gov.br/Noticia/Seti-encaminha-nova-versao-da-minuta-da-Lei-Geral-para-universidades
+https://www.seti.pr.gov.br/Noticia/Seti-encerra-gestao-2019-2026-com-investimentos-recordes-e-cerimonia-na-Galeria-de
 https://www.seti.pr.gov.br/Noticia/Seti-entrega-350-mascaras-de-protecao-para-o-Rotary
 https://www.seti.pr.gov.br/Noticia/Seti-entrega-50-mascaras-de-protecao-para-o-Rotary-Club-de-Curitiba
 https://www.seti.pr.gov.br/Noticia/Seti-entrega-Premio-Paranaense-de-Ciencia-e-Tecnologia
