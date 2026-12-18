@@ -1,12 +1,17 @@
 {
-  "data_utc": "2026-12-18T13:00:44+00:00",
-  "fila": 27,
-  "noticias_na_fila": 0,
-  "processadas": 27,
+  "data_utc": "2026-12-18T19:01:23+00:00",
+  "fila": 31,
+  "noticias_na_fila": 4,
+  "processadas": 31,
   "enviado": 22,
-  "pulado": 5,
-  "erro": 0,
-  "minutos": 11.0,
+  "pulado": 8,
+  "erro": 1,
+  "minutos": 42.2,
   "interrompido": null,
-  "erros": []
+  "erros": [
+    {
+      "url": "https://www.seti.pr.gov.br/Pagina/Propostas-de-Projetos-2013",
+      "erro": "esgotou tentativas"
+    }
+  ]
 }

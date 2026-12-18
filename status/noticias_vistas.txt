@@ -3514,6 +3514,7 @@ https://www.seti.pr.gov.br/Noticia/Governador-revoga-Decreto-que-cria-comissao-p
 https://www.seti.pr.gov.br/Noticia/Governador-sanciona-Lei-que-cria-mais-884-vagas-para-docentes-do-Ensino-Superior
 https://www.seti.pr.gov.br/Noticia/Governador-sanciona-Lei-que-institui-Universidade-Sem-Fronteiras
 https://www.seti.pr.gov.br/Noticia/Governador-sanciona-Orcamento-de-2024-com-receitas-e-despesas-de-R-687-bilhoes
+https://www.seti.pr.gov.br/Noticia/Governador-sanciona-Orcamento-de-R-846-bilhoes-para-2027
 https://www.seti.pr.gov.br/Noticia/Governador-sanciona-Orcamento-do-Estado-que-sera-de-R-546-bilhoes-em-2022
 https://www.seti.pr.gov.br/Noticia/Governador-sanciona-ampliacao-e-reajuste-do-auxilio-alimentacao-para-servidores
 https://www.seti.pr.gov.br/Noticia/Governador-sanciona-lei-paranaense-de-inovacao
@@ -6691,6 +6692,7 @@ https://www.seti.pr.gov.br/Noticia/Plataforma-vai-interligar-universidades-e-pol
 https://www.seti.pr.gov.br/Noticia/Plenaria-da-Rede-Zicosur-discute-projetos-de-mobilidade-universitaria
 https://www.seti.pr.gov.br/Noticia/Plenaria-de-Reitores-reune-quase-50-participantes-em-Foz
 https://www.seti.pr.gov.br/Noticia/Podcast-Noticia-Boa-Parana-destaca-iniciativas-das-universidades-estaduais-para-o-publico
+https://www.seti.pr.gov.br/Noticia/Podcast-Universidades-oferecem-orientacao-a-mulheres-nos-Nucleos-Maria-da-Penha
 https://www.seti.pr.gov.br/Noticia/Podcast-politica-de-atracao-de-investimentos-do-Governo-do-Estado-e-assunto-no-Noticia-Boa
 https://www.seti.pr.gov.br/Noticia/Policia-Cientifica-do-Parana-debate-experiencias-em-criminalistica-durante-conferencia
 https://www.seti.pr.gov.br/Noticia/Policia-Penal-e-Unioeste-formam-mulheres-privadas-de-liberdade-em-curso-de-Direitos-Humanos
@@ -7653,6 +7655,7 @@ https://www.seti.pr.gov.br/Noticia/Ratinho-Junior-sanciona-lei-que-reduz-IPVA-no
 https://www.seti.pr.gov.br/Noticia/Ratinho-Junior-se-reune-com-ministro-da-Saude-de-Portugal-para-debater-tecnologias-na-area
 https://www.seti.pr.gov.br/Noticia/Ratinho-Junior-se-reune-com-presidente-do-Google-Cloud-para-America-para-expandir-parceria
 https://www.seti.pr.gov.br/Noticia/Ratinho-Junior-visita-cooperativa-e-Centro-de-Inovacao-na-Argentina
+https://www.seti.pr.gov.br/Noticia/Ratinho-Junior-visita-empresa-que-montara-supercomputadores-em-parceria-com-o-Estado
 https://www.seti.pr.gov.br/Noticia/Reabertas-inscricoes-para-curso-de-extensao-em-fabricacao-de-queijos
 https://www.seti.pr.gov.br/Noticia/Reabertura-leva-mais-de-600-pessoas-ao-Museu-Campos-Gerais
 https://www.seti.pr.gov.br/Noticia/Reajuste-de-bolsas-da-Fundacao-Araucaria-beneficia-354-pesquisadores-da-UEL
@@ -9101,6 +9104,7 @@ https://www.seti.pr.gov.br/Noticia/Tecpar-desenvolve-e-oferece-ao-mercado-nova-C
 https://www.seti.pr.gov.br/Noticia/Tecpar-desenvolve-solucao-para-assegurar-qualidade-de-mascaras-profissionais
 https://www.seti.pr.gov.br/Noticia/Tecpar-desenvolve-teste-de-seguranca-de-coldre-para-licitacao-da-PRF
 https://www.seti.pr.gov.br/Noticia/Tecpar-discute-mercado-de-energia-e-lanca-nova-edicao-de-revista
+https://www.seti.pr.gov.br/Noticia/Tecpar-diversifica-portfolio-na-area-da-saude-e-reforca-atuacao-como-polo-de-inovacao
 https://www.seti.pr.gov.br/Noticia/Tecpar-divulga-edital-com-recursos-para-projetos-de-IA-em-empresas-do-Parana
 https://www.seti.pr.gov.br/Noticia/Tecpar-divulga-nova-plataforma-para-ensino-distancia
 https://www.seti.pr.gov.br/Noticia/Tecpar-e-AMP-fortalecem-parceria-para-apoiar-desenvolvimento-dos-municipios
