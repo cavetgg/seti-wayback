@@ -1,121 +1,12 @@
 {
-  "data_utc": "2027-01-02T02:45:10+00:00",
+  "data_utc": "2027-01-02T13:54:19+00:00",
   "fila": 27,
   "noticias_na_fila": 0,
   "processadas": 27,
-  "enviado": 0,
-  "pulado": 0,
-  "erro": 27,
-  "minutos": 238.4,
+  "enviado": 25,
+  "pulado": 2,
+  "erro": 0,
+  "minutos": 36.6,
   "interrompido": null,
-  "erros": [
-    {
-      "url": "https://www.seti.pr.gov.br/",
-      "erro": "esgotou tentativas"
-    },
-    {
-      "url": "https://www.seti.pr.gov.br/Noticias",
-      "erro": "esgotou tentativas"
-    },
-    {
-      "url": "https://www.seti.pr.gov.br/Pagina/Legislacao",
-      "erro": "esgotou tentativas"
-    },
-    {
-      "url": "https://www.seti.pr.gov.br/Fundacoes",
-      "erro": "esgotou tentativas"
-    },
-    {
-      "url": "https://www.seti.pr.gov.br/institucional/ari-i",
-      "erro": "esgotou tentativas"
-    },
-    {
-      "url": "https://www.seti.pr.gov.br/Pagina/Doacoes-referentes-Covid-19",
-      "erro": "esgotou tentativas"
-    },
-    {
-      "url": "https://www.seti.pr.gov.br/Pagina/Operacoes-Financeiras",
-      "erro": "esgotou tentativas"
-    },
-    {
-      "url": "https://www.seti.pr.gov.br/premio2023",
-      "erro": "esgotou tentativas"
-    },
-    {
-      "url": "https://www.seti.pr.gov.br/paranafazciencia",
-      "erro": "esgotou tentativas"
-    },
-    {
-      "url": "https://www.seti.pr.gov.br/Utah2023",
-      "erro": "esgotou tentativas"
-    },
-    {
-      "url": "https://www.seti.pr.gov.br/ageuni",
-      "erro": "esgotou tentativas"
-    },
-    {
-      "url": "https://www.seti.pr.gov.br/cct/pem",
-      "erro": "esgotou tentativas"
-    },
-    {
-      "url": "https://www.seti.pr.gov.br/Prime-2023",
-      "erro": "esgotou tentativas"
-    },
-    {
-      "url": "https://www.seti.pr.gov.br/ces/extensao",
-      "erro": "esgotou tentativas"
-    },
-    {
-      "url": "https://www.seti.pr.gov.br/pacoteinvestimentos2023",
-      "erro": "esgotou tentativas"
-    },
-    {
-      "url": "https://www.seti.pr.gov.br/Pagina/Termos-de-Cooperacao-e-TEDs-2023",
-      "erro": "esgotou tentativas"
-    },
-    {
-      "url": "https://www.seti.pr.gov.br/ns/nas",
-      "erro": "esgotou tentativas"
-    },
-    {
-      "url": "https://www.seti.pr.gov.br/ns/ncs",
-      "erro": "esgotou tentativas"
-    },
-    {
-      "url": "https://www.seti.pr.gov.br/ns/nics",
-      "erro": "esgotou tentativas"
-    },
-    {
-      "url": "https://www.seti.pr.gov.br/ns/nps",
-      "erro": "esgotou tentativas"
-    },
-    {
-      "url": "https://www.seti.pr.gov.br/ns/nrhs",
-      "erro": "esgotou tentativas"
-    },
-    {
-      "url": "https://www.seti.pr.gov.br/institucional/cruep",
-      "erro": "esgotou tentativas"
-    },
-    {
-      "url": "https://www.seti.pr.gov.br/Pagina/Transparencia-Informacoes",
-      "erro": "esgotou tentativas"
-    },
-    {
-      "url": "https://www.seti.pr.gov.br/Pagina/Fale-com-o-Ouvidor",
-      "erro": "esgotou tentativas"
-    },
-    {
-      "url": "https://www.seti.pr.gov.br/Pagina/Extratos-de-Contas",
-      "erro": "esgotou tentativas"
-    },
-    {
-      "url": "https://www.seti.pr.gov.br/ari",
-      "erro": "esgotou tentativas"
-    },
-    {
-      "url": "https://www.seti.pr.gov.br/ces/uvpr",
-      "erro": "esgotou tentativas"
-    }
-  ]
+  "erros": []
 }
